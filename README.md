@@ -190,6 +190,6 @@ Este projeto é voltado para fins educacionais e demonstração de portfólio. A
 
 ## Autor
 
-Desenvolvido por **Otávio Santos**.
+Desenvolvido por **Vinícius Andrade Da Silva**.
 
 Projeto criado para estudo prático de **LangChain, agentes SQL e análise de dados com IA**.
